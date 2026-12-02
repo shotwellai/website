@@ -158,7 +158,7 @@
     .score-key.segmentation { --marker: var(--score-seg); }
     .score-key.description { --marker: var(--score-desc); }
     .score-grid { border-top: 1px solid var(--wire-strong); }
-    .score-axis, .score-row { display: grid; grid-template-columns: minmax(135px, 168px) minmax(0, 1fr); gap: 16px; align-items: center; }
+    .score-axis, .score-row { display: grid; grid-template-columns: minmax(135px, 192px) minmax(0, 1fr); gap: 16px; align-items: center; }
     .score-axis { padding: 10px 0 6px; color: var(--dim); font: 11px/1.4 var(--mono); }
     .score-axis-scale { position: relative; height: 17px; margin: 0 8px; }
     .score-axis-scale span { position: absolute; left: var(--tick); transform: translateX(-50%); }
@@ -308,7 +308,7 @@ article h2,article h3{scroll-margin-top:32px}
   <main class="document" id="post">
     <article aria-labelledby="post-title">
       <header class="post-header">
-        <div class="post-meta"><span>Research</span><span>Updated November 17, 2026</span></div>
+        <div class="post-meta"><span>Research</span><span>Updated December 2, 2026</span></div>
         <h1 id="post-title">Shotwell-Bench</h1>
         <p class="post-subtitle">An annotation benchmark that accepts valid alternatives</p>
       </header>
@@ -760,7 +760,7 @@ article h2,article h3{scroll-margin-top:32px}
     }
 
     const scoreGrid = document.querySelector('#score-grid');
-    const scoreNames = { astra: 'GPT-6 Astra', sol: 'GPT-6.1 Sol', terra: 'GPT-6.1 Terra', argon: 'Gemini 4 Argon', opus: 'Claude Opus 5.5', luna: 'GPT-6 Luna', sonnet: 'Claude Sonnet 5.5', qwen35: 'Qwen3.5 397B', flora: 'NVIDIA FLORA', kimi3: 'Kimi K3', kimi31pro: 'Kimi K3.1 Pro', fable: 'Claude Fable 5.2', astra62: 'GPT-6.2 Astra', sol62: 'GPT-6.2 Sol', carbon: 'Gemini 4 Carbon' };
+    const scoreNames = { astra: 'GPT-6 Astra', sol: 'GPT-6.1 Sol', terra: 'GPT-6.1 Terra', argon: 'Gemini 4 Argon', opus: 'Claude Opus 5.5', luna: 'GPT-6 Luna', sonnet: 'Claude Sonnet 5.5', qwen35: 'Qwen3.5 397B', flora: 'NVIDIA FLORA', kimi3: 'Kimi K3', kimi31pro: 'Kimi K3.1 Pro', fable: 'Claude Fable 5.2', astra62: 'GPT-6.2 Astra', sol62: 'GPT-6.2 Sol', carbon: 'Gemini 4 Carbon', neon: 'Gemini 4 Neon', hydrogen: 'Gemini 4 Hydrogen' };
     const addPoint = (scale, model, kind, label, value, axisMin, axisMax) => {
       const point = document.createElement('button');
       point.type = 'button';
@@ -797,6 +797,8 @@ article h2,article h3{scroll-margin-top:32px}
       sol62: { imageRule: 'openai', input: 2, output: 10 },
       fable: { imageRule: 'anthropic', input: 8, output: 40 },
       carbon: { imageRule: 'google', input: 4, output: 20 },
+      neon: { imageRule: 'google', input: 3, output: 15 },
+      hydrogen: { imageRule: 'google', input: 1.5, output: 7.5 },
     };
     const floraCompletedPassSpend = 9.42775365 + 0.94503751;
     const floraFailedAttemptSeconds = 287;
@@ -956,7 +958,7 @@ article h2,article h3{scroll-margin-top:32px}
       drawCostChart();
     };
     new ResizeObserver(drawCostChart).observe(costChart);
-    fetch('./scores.json?v=2026-11-17-gpt62').then((response) => {
+    fetch('./scores.json?v=2026-12-02-neon').then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
     }).then((data) => {
