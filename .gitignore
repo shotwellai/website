@@ -4,10 +4,15 @@ node_modules/
 .claude/
 Visualizer Demo/
 docs/
-platform/.env
-platform/.env.*
-!platform/.env.example
-platform/dist/
+.env
+.env.*
+!.env.example
+dist/
 db-backups/
 *.sql
 *.sql.gz
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.bundle

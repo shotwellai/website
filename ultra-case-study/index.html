@@ -201,8 +201,7 @@
     <button class="tbtn" data-theme-toggle type="button" aria-label="Toggle theme">☀</button>
     <a href="/blog">Blog</a>
     <a href="https://demo.shotwell.ai/">Demo</a>
-    <a class="ghostcta" href="/contact/">Talk to us</a>
-    <a class="cta" href="https://app.shotwell.ai/">Upload videos now <small>· 24 hr turnaround</small></a>
+    <a class="cta" href="/contact/">Talk to us</a>
   </div>
 </div>
 
@@ -411,7 +410,7 @@
       <div class="ctas">
         <a class="cta" href="https://demo.shotwell.ai/">Try the demo</a>
         <a class="ghost" href="https://calendly.com/nour-shotwell/30-minute-meeting-w-team">Book a call</a>
-        <a class="ghost" href="https://app.shotwell.ai/">Upload videos</a>
+        <a class="ghost" href="/contact/">Talk to us</a>
       </div>
     </div>
 
@@ -454,12 +453,6 @@ img.src='/ultra-case-study/assets/ultra-robot.png';
 init(); syncMark();
 addEventListener('themechange',function(){render();syncMark();});
 var to; addEventListener('resize',function(){clearTimeout(to);to=setTimeout(render,150);});
-/* local preview: point the app CTAs at the locally running platform */
-if(location.hostname==='localhost'||location.hostname==='127.0.0.1'){
-  document.querySelectorAll('a[href^="https://app.shotwell.ai"]').forEach(function(a){
-    a.href='http://localhost:3456/';
-  });
-}
 </script>
 <script src="/concepts/concept-animation.js"></script>
 </body>

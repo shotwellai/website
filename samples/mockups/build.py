@@ -220,8 +220,7 @@ NAV = """<div class="brandbar">
     <button class="theme tbtn" type="button" aria-label="Toggle theme">☾</button>
     <a href="/ultra-case-study/">Blog</a>
     <a href="https://demo.shotwell.ai/">Demo</a>
-    <a class="ghostcta" href="/contact/">Talk to us</a>
-    <a class="cta" href="https://app.shotwell.ai/">Upload videos now <small>· 24 hr turnaround</small></a>
+    <a class="cta" href="/contact/">Talk to us</a>
   </div>
 </div>
 """
@@ -271,7 +270,7 @@ REST = """<section class="deliver"><div class="wrap">
 
 <section class="takes"><div class="wrap">
   <div class="head"><div><h2>All forms of data</h2></div>
-    <p>Egocentric, teleoperation, UMI, or deployment footage. Send us MP4, MCAP, or LeRobot, and get labels back as JSON or CSV within 24 hours.</p></div>
+    <p>Egocentric, teleoperation, UMI, or deployment footage. Annotation for MP4, MCAP, and LeRobot, with labels in JSON or CSV.</p></div>
   <div class="runner"><canvas data-art="runner" aria-label="Four ways robot data is collected, passing along one line: VR teleoperation, leader and follower arms, UMI handheld grippers, and egocentric video."></canvas></div>
 </div></section>
 
@@ -352,7 +351,7 @@ A_CSS = """
 """
 A_HERO = f"""<header class="hero"><div class="wrap">
   <h1>Annotations for <span class="anchor">robotics</span></h1>
-  <div class="grid"><p>{INTRO}</p><div class="ctas"><a class="btn primary" href="https://app.shotwell.ai/">Upload videos · 24 h</a><a class="textlink" href="#contact">or talk to us</a></div></div>
+  <div class="grid"><p>{INTRO}</p><div class="ctas"><a class="btn primary" href="/contact/">Talk to us</a><a class="textlink" href="/ultra-case-study/">Read case study</a></div></div>
 </div></header>
 """
 
@@ -393,9 +392,9 @@ B_HERO = f"""<div class="bento">
     <span class="chip">46 episodes · 8 subtasks · fold_clothing</span>
     <div class="legend"><span>Pick up</span><span>Straighten</span><span>Folds</span><span>Stack · Home</span></div></div>
   <div class="panel text"><div><h1>Know what is in every episode</h1><p>{INTRO}</p></div>
-    <div class="ctas"><a class="btn primary" href="https://app.shotwell.ai/">Upload videos</a><a class="btn ghost" href="#contact">Talk to us</a></div></div>
+    <div class="ctas"><a class="btn primary" href="/contact/">Talk to us</a><a class="btn ghost" href="/ultra-case-study/">Read case study</a></div></div>
   <div class="minis">
-    <div class="mini"><div class="big">24 h</div><p>From upload to reviewed labels.</p></div>
+    <div class="mini"><div class="big">24 h</div><p>Frame-accurate, reviewed labels.</p></div>
     <div class="mini"><div class="big">6×</div><p>More operators per QA reviewer.</p></div>
   </div>
 </div>
@@ -423,7 +422,7 @@ C_HERO = f"""<header class="plate"><canvas data-art="shapes" aria-hidden="true">
   {NAV}
   <div class="bottom"><div class="wrap">
     <div class="text"><h1>Annotations for robotics data</h1><p>{INTRO}</p>
-      <div class="ctas"><a class="btn primary" href="https://app.shotwell.ai/">Upload videos · 24 h</a><a class="textlink" href="#contact">or talk to us</a></div></div>
+      <div class="ctas"><a class="btn primary" href="/contact/">Talk to us</a><a class="textlink" href="/ultra-case-study/">Read case study</a></div></div>
     <a class="latest" href="/ultra-case-study/"><span>LATEST</span>How Ultra reviews 6× more operators →</a>
   </div></div>
 </header>
@@ -549,14 +548,14 @@ D_NAV = """<nav><div class="wrap">
       <button data-p="teal" style="background:#7FC3C4" aria-label="Teal" aria-pressed="false"></button>
       <button data-p="berry" style="background:#DE7FA8" aria-label="Berry" aria-pressed="false"></button>
       <button data-p="clear" style="background:#D5D9E0" aria-label="Clear" aria-pressed="false"></button></span>
-    <a class="btn primary" href="https://app.shotwell.ai/">Upload videos</a></div>
+    <a class="btn primary" href="/contact/">Talk to us</a></div>
 </div></nav>
 """
 
 D_HERO = f"""<header class="ahero"><div class="wrap grid">
   <div><h1>Annotations for robotics <span class="colour"><span>d</span><span>a</span><span>t</span><span>a</span></span></h1>
     <p>{INTRO}</p>
-    <div class="ctas"><a class="btn primary" href="https://app.shotwell.ai/">Upload videos · 24 h</a><a class="textlink" href="#contact">or talk to us</a></div></div>
+    <div class="ctas"><a class="btn primary" href="/contact/">Talk to us</a><a class="textlink" href="/ultra-case-study/">Read case study</a></div></div>
   <div class="unit">
     <div class="power px"><b></b>POWER</div>
     <div class="bezel"><div class="rule"><i></i>Dot matrix with subtask labels<i></i></div>

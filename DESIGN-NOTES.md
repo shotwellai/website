@@ -292,7 +292,7 @@ full page, which is where the accent has to carry the CTA, eyebrow rules, pass t
 saturated field simultaneously.
 
 Reworked 2026-08-03 to use only content from today's live site: real headline/subtitle,
-nav = Case study / Talk to us / Upload videos now (24 hr), Ultra case-study section (the
+nav = Case study / Talk to us / Talk to us, Ultra case-study section (the
 10→60 operators line + the `dataset.query` card, linking `/ultra-case-study/`), trusted-by,
 and the yellow field is the contact block. The hero scrubber uses the **real 8-subtask
 segmentation of fold-rubric.mp4 from `hero-pipeline.js`** (labels, timings, rubric rules);

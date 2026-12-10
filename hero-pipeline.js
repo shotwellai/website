@@ -51,7 +51,7 @@
   }
 
   // episode 0 keeps the hand-authored original clip + grading; the four new
-  // uploads each get a randomized segmentation, grading and name.
+  // clips each get a randomized segmentation, grading and name.
   var EPDATA = [{
     src: 'fold-rubric.mp4',
     name: 'episode_0431',
