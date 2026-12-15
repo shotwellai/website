@@ -308,7 +308,7 @@ article h2,article h3{scroll-margin-top:32px}
   <main class="document" id="post">
     <article aria-labelledby="post-title">
       <header class="post-header">
-        <div class="post-meta"><span>Research</span><span>Updated December 2, 2026</span></div>
+        <div class="post-meta"><span>Research</span><span>Updated December 11, 2026</span></div>
         <h1 id="post-title">Shotwell-Bench</h1>
         <p class="post-subtitle">An annotation benchmark that accepts valid alternatives</p>
       </header>
@@ -760,7 +760,7 @@ article h2,article h3{scroll-margin-top:32px}
     }
 
     const scoreGrid = document.querySelector('#score-grid');
-    const scoreNames = { astra: 'GPT-6 Astra', sol: 'GPT-6.1 Sol', terra: 'GPT-6.1 Terra', argon: 'Gemini 4 Argon', opus: 'Claude Opus 5.5', luna: 'GPT-6 Luna', sonnet: 'Claude Sonnet 5.5', qwen35: 'Qwen3.5 397B', flora: 'NVIDIA FLORA', kimi3: 'Kimi K3', kimi31pro: 'Kimi K3.1 Pro', fable: 'Claude Fable 5.2', astra62: 'GPT-6.2 Astra', sol62: 'GPT-6.2 Sol', carbon: 'Gemini 4 Carbon', neon: 'Gemini 4 Neon', hydrogen: 'Gemini 4 Hydrogen' };
+    const scoreNames = { astra: 'GPT-6 Astra', sol: 'GPT-6.1 Sol', terra: 'GPT-6.1 Terra', argon: 'Gemini 4 Argon', opus: 'Claude Opus 5.5', luna: 'GPT-6 Luna', sonnet: 'Claude Sonnet 5.5', qwen35: 'Qwen3.5 397B', flora: 'NVIDIA FLORA', kimi3: 'Kimi K3', kimi31pro: 'Kimi K3.1 Pro', fable: 'Claude Fable 5.2', astra62: 'GPT-6.2 Astra', sol62: 'GPT-6.2 Sol', carbon: 'Gemini 4 Carbon', neon: 'Gemini 4 Neon', hydrogen: 'Gemini 4 Hydrogen', astra63: 'GPT-6.3 Astra' };
     const addPoint = (scale, model, kind, label, value, axisMin, axisMax) => {
       const point = document.createElement('button');
       point.type = 'button';
@@ -794,6 +794,7 @@ article h2,article h3{scroll-margin-top:32px}
       kimi3: { imageRule: 'openai', input: 0.1624, output: 9.75 },
       kimi31pro: { imageRule: 'openai', input: 2, output: 10 },
       astra62: { imageRule: 'openai', input: 8, output: 40 },
+      astra63: { imageRule: 'openai', input: 8, output: 40 },
       sol62: { imageRule: 'openai', input: 2, output: 10 },
       fable: { imageRule: 'anthropic', input: 8, output: 40 },
       carbon: { imageRule: 'google', input: 4, output: 20 },
